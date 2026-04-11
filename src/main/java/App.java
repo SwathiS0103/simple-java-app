@@ -1,9 +1,9 @@
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
 public class App {
-    public static void main(String[] args) throws Exception {
-        System.out.println("Java CI/CD Application Started...");
-        while (true) {
-            Thread.sleep(5000);
-            System.out.println("Hello from Java CI/CD Pipeline!");
-        }
+    public static void main(String[] args) {
+        SpringApplication.run(App.class, args);
     }
 }
